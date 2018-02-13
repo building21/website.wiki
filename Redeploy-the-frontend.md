@@ -1,4 +1,4 @@
-`$ ssh user@144.217.6.73
+```$ ssh user@144.217.6.73
 
 $ sudo become-hakyll
 
@@ -8,4 +8,4 @@ $ git pull
 
 $ ./deploy.sh
 
-$ ./build-frontend.sh`
+$ ./build-frontend.sh```
