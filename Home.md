@@ -2,7 +2,7 @@
 
 
 ### Here are some of the things you can do with the website!
-* Redeploy the front end
+* [Redeploy the frontend](https://github.com/building21/website/wiki/Redeploy-the-frontend)
 * Update the redirects 
 * Chat through our IRC channel
 
