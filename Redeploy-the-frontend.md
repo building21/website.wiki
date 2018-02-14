@@ -1,5 +1,5 @@
 ```
-$ ssh user@144.217.6.73
+$ ssh user@building21.ca
 $ sudo become-hakyll
 $ cd b21
 $ git pull
